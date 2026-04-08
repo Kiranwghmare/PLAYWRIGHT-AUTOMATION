@@ -1,0 +1,32 @@
+{
+  "locations": [
+    {
+      "bu": "AKUNA",
+      "parentLevel": "HO",
+      "parentLocation": "INDIA",
+      "name": "TLM_AUTO_001",
+      "shortName": "TLM001"
+    },
+    {
+      "bu": "AKUNA",
+      "parentLevel": "TLM",
+      "parentLocation": "TLM_AUTO_001",
+      "name": "SLM_AUTO_001",
+      "shortName": "SLM001"
+    },
+    {
+      "bu": "AKUNA",
+      "parentLevel": "SLM",
+      "parentLocation": "SLM_AUTO_001",
+      "name": "FLM_AUTO_001",
+      "shortName": "FLM001"
+    },
+    {
+      "bu": "AKUNA",
+      "parentLevel": "FLM",
+      "parentLocation": "FLM_AUTO_001",
+      "name": "SE_AUTO_001",
+      "shortName": "SE001"
+    }
+  ]
+}

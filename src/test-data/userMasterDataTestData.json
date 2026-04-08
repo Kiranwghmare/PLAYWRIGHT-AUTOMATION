@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "userName": "Kiran Waghmare",
+      "userShortName": "KW",
+      "desgination": "NATIONAL SALES MANAGER",
+      "legacyCode": "TLM_AUTO_001",
+      "city": "Mumbai",
+      "bu": "AKINA",
+      "level": "TLM",
+      "role": "TLM",
+      "lastDarDate": "",
+      "location": "TLM_AUTO_001",
+      "attachmentDate": "01-04-2026",
+      "reportingStartDate": "01-04-2026",
+      "address": "Andheri East, Mumbai",
+      "mobileNo": "9876543210",
+      "email": "kiran.waghmare@test.com",
+      "telePhoneNo": "02212345678"
+    },
+    {
+      "userName": "Test User2",
+      "userShortName": "TU",
+      "desgination": "AREA SALES MANAGER",
+      "legacyCode": "TLM_AUTO_002",
+      "city": "Pune",
+      "bu": "AKINA",
+      "level": "TLM",
+      "role": "TLM",
+      "lastDarDate": "",
+      "location": "TLM_AUTO_001",
+      "attachmentDate": "01-04-2026",
+      "reportingStartDate": "01-04-2026",
+      "address": "Pune City",
+      "mobileNo": "9123456789",
+      "email": "test2@test.com",
+      "telePhoneNo": "02012345678"
+    }
+  ]
+}

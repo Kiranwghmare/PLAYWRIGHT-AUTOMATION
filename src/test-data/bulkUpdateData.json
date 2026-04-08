@@ -1,0 +1,19 @@
+{
+  "bulkUpdateUsers": [
+    {
+      "class": "NON CORE",
+      "vf": "3",
+      "ppd": "120",
+      "rxPotential": "500",
+      "rxSupport": "300",
+      "ageBracket": "66 to 70",
+      "subSpeciality": "Middle Level",
+      "likingAcademic": " Low",
+      "speciality": "PG - CARDIO - DM - YEAR 2",
+      "physicianPractice": "Phy with more Cardio Practice",
+      "yearOfPractice": "Above 35",
+      "facility": "Clinical Dermatology Practice",
+      "category": "AL"
+    }
+  ]
+}
